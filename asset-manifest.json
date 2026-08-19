@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Calci/static/css/main.bc1ec813.css",
+    "main.js": "/Calci/static/js/main.f56ca7f0.js",
+    "index.html": "/Calci/index.html",
+    "main.bc1ec813.css.map": "/Calci/static/css/main.bc1ec813.css.map",
+    "main.f56ca7f0.js.map": "/Calci/static/js/main.f56ca7f0.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.bc1ec813.css",
+    "static/js/main.f56ca7f0.js"
+  ]
+}
