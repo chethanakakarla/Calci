@@ -1,0 +1,136 @@
+
+button 
+{
+    width: 43px;
+    height: 30px;
+}
+:root {
+  --bg-color: #1e222b;
+  --shadow-dark: #14171d;
+  --shadow-light: #282d39;
+  --text-main: #00f3ff;
+  --accent-pink: #ff007f;
+  --accent-cyan: #00f3ff;
+  --accent-green: #00ff88;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg-color);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: var(--bg-color);
+}
+
+/* Outer Neumorphic Card */
+.calci-card {
+  width: 320px;
+  padding: 28px 24px;
+  border-radius: 30px;
+  background: var(--bg-color);
+  box-shadow: 
+    12px 12px 24px var(--shadow-dark),
+    -12px -12px 24px var(--shadow-light);
+  animation: fadeIn 0.6s ease-out;
+}
+
+/* Inset Neumorphic Display */
+.display-container {
+  margin-bottom: 24px;
+  border-radius: 16px;
+  background: var(--bg-color);
+  box-shadow: 
+    inset 5px 5px 10px var(--shadow-dark),
+    inset -5px -5px 10px var(--shadow-light);
+  padding: 12px 16px;
+}
+
+.calci-input {
+  width: 100%;
+  height: 50px;
+  border: none;
+  outline: none;
+  background: transparent;
+  text-align: right;
+  font-size: 2rem;
+  font-weight: 600;
+  color: var(--text-main);
+  text-shadow: 0 0 8px rgba(0, 243, 255, 0.6);
+  box-sizing: border-box;
+}
+
+.keyboard-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.keyboard-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+/* Neumorphic Button Base */
+.neu-btn {
+  flex: 1;
+  height: 55px;
+  border: none;
+  border-radius: 16px;
+  background: var(--bg-color);
+  color: #e0e0e0;
+  font-size: 1.25rem;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 
+    6px 6px 12px var(--shadow-dark),
+    -6px -6px 12px var(--shadow-light);
+  transition: all 0.15s ease;
+  user-select: none;
+}
+
+/* Interactive Button Animations */
+.neu-btn:hover {
+  transform: translateY(-2px);
+}
+
+.neu-btn:active {
+  transform: translateY(0);
+  box-shadow: 
+    inset 4px 4px 8px var(--shadow-dark),
+    inset -4px -4px 8px var(--shadow-light);
+}
+
+/* Neon Style Variations */
+.btn-operator {
+  color: var(--accent-cyan);
+  text-shadow: 0 0 6px rgba(0, 243, 255, 0.5);
+}
+
+.btn-clear {
+  color: var(--accent-pink);
+  text-shadow: 0 0 6px rgba(255, 0, 127, 0.5);
+}
+
+.btn-equal {
+  color: var(--accent-green);
+  text-shadow: 0 0 6px rgba(0, 255, 136, 0.5);
+}
+
+/* Entrance Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.92);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
